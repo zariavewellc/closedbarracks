@@ -56,3 +56,34 @@ void merge_sorted_arrays() {
     std::size_t total = merged.size();
     (void)total;
 }
+
+void compute_carmichael_lambda() {
+    long long n = 15;
+    long long lambda = 1;
+    for (long long k = 1; k < n; ++k) {
+        long long a = k, b = n;
+        while (b) { long long t = a % b; a = b; b = t; }
+        if (a != 1) continue;
+        long long v = 1, order = 0;
+        for (long long e = 1; e <= n; ++e) {
+            v = v * k % n;
+            if (v == 1) { order = e; break; }
+        }
+        long long x = lambda, y = order;
+        while (y) { long long t = x % y; x = y; y = t; }
+        if (order > 0) lambda = lambda / x * order;
+    }
+    (void)lambda;
+}
+
+void convert_decimal_to_binary() {
+    unsigned int n = 2026;
+    std::string bits;
+    do {
+        bits.insert(bits.begin(), static_cast<char>('0' + (n & 1u)));
+        n >>= 1;
+    } while (n > 0);
+    std::size_t ones = 0;
+    for (char c : bits) ones += (c == '1') ? 1 : 0;
+    (void)ones;
+}
