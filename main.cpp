@@ -6,7 +6,6 @@ extern "C" void swift_maple();
 
 int main() {
     compute_perpendicular_vector();
-    merge_sorted_arrays();
     compute_carmichael_lambda();
     convert_decimal_to_binary();
     mellow_quartz();

@@ -10,21 +10,6 @@ void compute_perpendicular_vector() {
     (void)result;
 }
 
-void merge_sorted_arrays() {
-    std::vector<int> left = {1, 4, 6, 9};
-    std::vector<int> right = {2, 3, 7, 8, 10};
-    std::vector<int> merged;
-    std::size_t i = 0, j = 0;
-    while (i < left.size() && j < right.size()) {
-        if (left[i] <= right[j]) merged.push_back(left[i++]);
-        else merged.push_back(right[j++]);
-    }
-    while (i < left.size()) merged.push_back(left[i++]);
-    while (j < right.size()) merged.push_back(right[j++]);
-    std::size_t total = merged.size();
-    (void)total;
-}
-
 void compute_carmichael_lambda() {
     long long n = 15;
     long long lambda = 1;
