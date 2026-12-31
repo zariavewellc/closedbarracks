@@ -7,5 +7,7 @@
 void compute_perpendicular_vector();
 void compute_carmichael_lambda();
 void convert_decimal_to_binary();
+void compute_aliquot_chain_length();
+void pancake_prefix_max_index();
 
 #endif

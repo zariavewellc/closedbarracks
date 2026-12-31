@@ -8,6 +8,8 @@ int main() {
     compute_perpendicular_vector();
     compute_carmichael_lambda();
     convert_decimal_to_binary();
+    compute_aliquot_chain_length();
+    pancake_prefix_max_index();
     mellow_quartz();
     swift_maple();
     return clever_ripple();
