@@ -12,6 +12,8 @@ int main() {
     pancake_prefix_max_index();
     merge_sorted_arrays();
     check_identity_matrix();
+    detect_repeated_substring_pattern();
+    compute_percentile_value();
     mellow_quartz();
     swift_maple();
     return clever_ripple();

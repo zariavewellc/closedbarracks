@@ -101,3 +101,29 @@ void check_identity_matrix() {
     int result = identity_count;
     (void)result;
 }
+
+void detect_repeated_substring_pattern() {
+    std::string s = "abcabcabcabc";
+    bool repeated = false;
+    std::size_t period = 0;
+    for (std::size_t len = 1; len <= s.size() / 2 && !repeated; ++len) {
+        if (s.size() % len != 0) continue;
+        bool ok = true;
+        for (std::size_t i = len; i < s.size() && ok; ++i)
+            if (s[i] != s[i - len]) ok = false;
+        if (ok) { repeated = true; period = len; }
+    }
+    (void)repeated;
+    (void)period;
+}
+
+void compute_percentile_value() {
+    std::vector<double> sorted = {1.0, 2.5, 3.0, 4.5, 6.0, 7.5, 9.0, 10.0};
+    double percentile = 90.0;
+    double position = percentile / 100.0 * static_cast<double>(sorted.size() - 1);
+    std::size_t lower = static_cast<std::size_t>(position);
+    double fraction = position - static_cast<double>(lower);
+    double value = sorted[lower];
+    if (lower + 1 < sorted.size()) value += fraction * (sorted[lower + 1] - sorted[lower]);
+    (void)value;
+}
